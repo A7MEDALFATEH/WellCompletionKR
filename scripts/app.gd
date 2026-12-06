@@ -65,9 +65,11 @@ var _presentation_elapsed := 0.0
 var _presentation_playing := true
 var _pre_presentation_fullscreen := false
 var _started := false
+var _closing := false
 
 
 func _ready() -> void:
+	get_tree().auto_accept_quit = false
 	identity.load_identity()
 	_load_state()
 	theme = UI.create()
@@ -87,7 +89,7 @@ func _ready() -> void:
 
 
 func _process(delta: float) -> void:
-	if not presentation_mode or not _presentation_playing or is_instance_valid(_settings_shade):
+	if _closing or not presentation_mode or not _presentation_playing or is_instance_valid(_settings_shade):
 		return
 	_presentation_elapsed += delta
 	var duration := float(PRESENTATION[_presentation_step][1])
@@ -269,12 +271,24 @@ func save_progress() -> void:
 
 
 func play_effect(kind := "ui") -> void:
-	_audio.effect(kind)
+	if not _closing:
+		_audio.effect(kind)
 
 
-func close_application() -> void:
+func close_application(exit_code := 0) -> void:
+	if _closing:
+		return
+	_closing = true
 	save_progress()
-	get_tree().quit()
+	_audio.stop_all()
+	if DisplayServer.get_name() != "headless":
+		await get_tree().create_timer(0.12).timeout
+	get_tree().quit(exit_code)
+
+
+func _notification(what: int) -> void:
+	if what == NOTIFICATION_WM_CLOSE_REQUEST:
+		close_application()
 
 
 func start_presentation() -> void:

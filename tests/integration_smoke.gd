@@ -383,4 +383,8 @@ func _check(result: bool, message: String) -> void:
 
 func _finish() -> void:
 	print("Smoke and engineering verification: ", checks - failures.size(), "/", checks, " checks passed")
-	quit(0 if failures.is_empty() else 1)
+	var result := 0 if failures.is_empty() else 1
+	if is_instance_valid(app):
+		app.call("close_application", result)
+	else:
+		quit(result)

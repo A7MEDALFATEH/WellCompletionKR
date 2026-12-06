@@ -68,6 +68,14 @@ func update_volumes(effects: float, ambience: float, narration: float) -> void:
 		_ambience_player.volume_linear = ambience
 
 
+func stop_all() -> void:
+	for player in [_effect_player, _ambience_player, _narrator]:
+		if is_instance_valid(player):
+			player.stop()
+			player.stream = null
+	_effects.clear()
+
+
 func _wave(seconds: float, tones: Vector2, loop := false) -> AudioStreamWAV:
 	const RATE := 22050
 	var frames := roundi(seconds * RATE)

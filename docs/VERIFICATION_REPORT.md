@@ -8,6 +8,7 @@
 | Core run | 80 of 80 checks passed in a fresh profile. The suite covered both academic screens, two logos and balanced columns, intro skip, module navigation, zoom and reset, equipment state and failures, all six labs and all six mission chapters, Arabic RTL, preferences, progress and the offline presentation. [Headless suite](../tests/integration_smoke.gd) |
 | Lecture charts | The independent Figure 1-40 reading, Figure 1-42 configuration reading, domain rejection, manual mode and worked-example preset passed. |
 | Audio | Godot loaded all twelve packaged Ogg Vorbis clips in English and Arabic. Decoding, duration and looping flags were verified. Arabic technical terms have exact written subtitles alongside the synthesized voice. |
+| Shutdown | A verbose graphical run of the complete suite passed after verifying that the app stops and releases audio streams before exit. |
 | Windows x86-64 export | Export succeeded with the matching official Godot Windows template. The ZIP passed integrity checks and contains a PE32+ x86-64 GUI executable, its external PCK, launcher instructions and the editable academic configuration. |
 | Windows compatibility | The Windows build ran through its academic welcome, 3D introduction, main menu, credits and three module routes using Wine 10 and Mesa Compatibility rendering. Configuration overrides were exercised in a separate local copy, including a title, a supervisor, a year and a relative logo replacement. |
 
