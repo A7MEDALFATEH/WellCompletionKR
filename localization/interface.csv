@@ -1,0 +1,212 @@
+keys,en,ar
+1 contact/ft,1 contact/ft,نقطة واحدة/ft
+1 lbf = 4.44822 N. The illustrative threshold has no equipment rating.,1 lbf = 4.44822 N. The illustrative threshold has no equipment rating.,1 lbf = 4.44822 N. العتبة التوضيحية لا تمثل تصنيف المعدة.
+2 contacts/ft,2 contacts/ft,نقطتان/ft
+4 contacts/ft,4 contacts/ft,أربع نقاط/ft
+A lower permeability zone uses more of the pressure drop close to the well at a fixed drawdown. Open the chart to see where.,A lower permeability zone uses more of the pressure drop close to the well at a fixed drawdown. Open the chart to see where.,يستهلك النطاق الأقل نفاذية جزءًا أكبر من فرق الضغط قرب البئر عند ثبات فرق الضغط الكلي. افتح المنحنى لرؤية الموقع.
+A shorter interval concentrates inflow and can add resistance. Interval selection may also help manage water or gas entry.,A shorter interval concentrates inflow and can add resistance. Interval selection may also help manage water or gas entry.,يزيد المقطع الأقصر تركيز الجريان وقد يزيد المقاومة. قد يساعد اختيار المقطع في التحكم بدخول الماء أو الغاز.
+Academic Credits,Academic Credits,البيانات الأكاديمية
+Academic Year,Academic Year,السنة الدراسية
+Altered permeability (mD),Altered permeability (mD),النفاذية المتأثرة (mD)
+Alternative,Alternative,بديل
+Ambient sound,Ambient sound,الصوت المحيطي
+Anchored,Anchored,مثبّت
+Back,Back,رجوع
+Begin route,Begin route,بدء الرحلة
+Cancel,Cancel,إلغاء
+"Casing, cement and production tubing","Casing, cement and production tubing",الغلاف والإسمنت وأنابيب الإنتاج
+Change inputs and measure their effects in six engineering labs.,Change inputs and measure their effects in six engineering labs.,غيّر المدخلات وقِس تأثيرها في ست تجارب هندسية.
+"Change the scenario and compare selectivity, sand control, and isolation.","Change the scenario and compare selectivity, sand control, and isolation.",غيّر الحالة وقارن الانتقائية والتحكم في الرمال والعزل.
+Chart S_c (dimensionless),Chart S_c (dimensionless),مخطط S_c (بلا أبعاد)
+Chart Sₚₚ (dimensionless),Chart Sₚₚ (dimensionless),مخطط Sₚₚ (بلا أبعاد)
+Check valve,Check valve,صمام عدم الرجوع
+Choose a component to inspect its place and purpose in the completion.,Choose a component to inspect its place and purpose in the completion.,اختر مكوناً لتفحص موقعه ودوره في الإكمال.
+Christmas tree,Christmas tree,شجرة الميلاد
+Close,Close,أغلق
+Close command,Close command,أمر الإغلاق
+Closed,Closed,مغلق
+Compare a representative fault to normal conditions,Compare a representative fault to normal conditions,قارن حالة عطل تمثيلية بالحالة الطبيعية
+Compare an alternative configuration or a restricted connection and explain how the results change.,Compare an alternative configuration or a restricted connection and explain how the results change.,قارن تصميمًا بديلًا أو اتصالًا مقيّدًا واشرح كيف تتغير النتائج.
+Compare baseline,Compare baseline,قارن بخط الأساس
+Complete the Well,Complete the Well,أكمل البئر
+Completed,Completed,مكتمل
+Completion A,Completion A,الإكمال أ
+Completion B,Completion B,الإكمال ب
+Completion Guide,Completion Guide,دليل الإكمال
+Condition,Condition,الحالة
+Configuration skin is corrected by total thickness divided by the communicating thickness. The drawing shows abstract channels.,Configuration skin is corrected by total thickness divided by the communicating thickness. The drawing shows abstract channels.,يُصحح سكين التهيئة بقسمة السمك الكلي على سمك المقطع المتصل. يوضح الرسم قنوات مجردة.
+Control pressure lost,Control pressure lost,فقدان ضغط التحكم
+Corrected configuration skin,Corrected configuration skin,سكين التهيئة المصحح
+Damaged,Damaged,متضرر
+Decision review,Decision review,مراجعة الاختيارات
+Depth compressed and radial dimensions exaggerated,Depth compressed and radial dimensions exaggerated,الأعماق مضغوطة بصرياً والأقطار مبالغ فيها
+Depth scale,Depth scale,مقياس العمق
+Device,Device,المعدة
+Digitized reading ≈ %.2f,Digitized reading ≈ %.2f,القراءة المرقمنة ≈ %.2f
+Done,Done,تم
+Drag to orbit  /  Shift-drag or right-drag to pan  /  Scroll to zoom,Drag to orbit  /  Shift-drag or right-drag to pan  /  Scroll to zoom,اسحب للدوران  /  Shift أو الزر الأيمن للتحريك  /  عجلة الفأرة للتكبير
+Educational schematic · Geometry and particle motion are illustrative,Educational schematic · Geometry and particle motion are illustrative,مخطط تعليمي · الأشكال وحركة الجسيمات لأغراض التوضيح
+Educational scores for this scenario. Each category is out of 100.,Educational scores for this scenario. Each category is out of 100.,درجات تعليمية لهذه الحالة. كل فئة من 100.
+Effective area (in²),Effective area (in²),المساحة الفعّالة (in²)
+End presentation,End presentation,إنهاء العرض
+Engineer,Engineer,مهندس
+Engineer Mode,Engineer Mode,وضع المهندس
+Engineering Laboratories,Engineering Laboratories,المختبرات الهندسية
+Exit,Exit,خروج
+Exploded view,Exploded view,عرض تفكيكي
+Failure,Failure,عطل
+Fault active,Fault active,عطل نشط
+Fewer completion components,Fewer completion components,مكونات إكمال أقل
+"Fig. 1-40, PDF p. 92. The plotted case uses hₜ/r_w = 66.67. The prose labels this ratio differently from the chart's worked geometry.","Fig. 1-40, PDF p. 92. The plotted case uses hₜ/r_w = 66.67. The prose labels this ratio differently from the chart's worked geometry.",الشكل 1-40، صفحة PDF 92. تستخدم الحالة المرسومة hₜ/r_w = 66.67. يختلف تعريف النسبة في النص عن هندسة المخطط.
+"Fig. 1-42, PDF pp. 106 and 131. Digitized positive one-sided curves; other conditions need an independent chart reading.","Fig. 1-42, PDF pp. 106 and 131. Digitized positive one-sided curves; other conditions need an independent chart reading.",الشكل 1-42، صفحات PDF 106 و131. منحنيات موجبة مرقمنة من جهة واحدة؛ تتطلب الحالات الأخرى قراءة مستقلة.
+Flow particles,Flow particles,جسيمات الجريان
+Fluid legend,Fluid legend,مفتاح الموائع
+Follow the gold markers from the selected oil interval to the wellhead. Casing and cement separate the surrounding gas and water zones.,Follow the gold markers from the selected oil interval to the wellhead. Casing and cement separate the surrounding gas and water zones.,تتبّع الجسيمات الذهبية من مقطع النفط المحدد إلى رأس البئر. يفصل التغليف والإسمنت نطاقي الغاز والماء المحيطين.
+Follow with camera,Follow with camera,المتابعة بالكاميرا
+For educational use,For educational use,للاستخدام التعليمي
+For your next run,For your next run,للمحاولة التالية
+Formation damage,Formation damage,ضرر التكوين
+Formation skin,Formation skin,سكين التكوين
+Forward drive lifts the check valve. Reverse drive pushes an intact valve against its seat.,Forward drive lifts the check valve. Reverse drive pushes an intact valve against its seat.,يفتح الدفع الأمامي صمام عدم الرجوع. ويضغط الدفع العكسي الصمام السليم على مقعده.
+Forward flow,Forward flow,جريان أمامي
+Forward path active,Forward path active,مسار الجريان الأمامي نشط
+Full interval baseline: b = 1.000,Full interval baseline: b = 1.000,خط أساس المقطع الكامل: b = 1.000
+Fullscreen,Fullscreen,ملء الشاشة
+Graphics quality,Graphics quality,جودة الرسوم
+Guided reading,Guided reading,قراءة موجهة
+Hide entry,Hide entry,أخفِ المسارات
+High,High,عالية
+Holding the safety valve open allows through flow. A closure command isolates the tubing unless the valve is stuck open.,Holding the safety valve open allows through flow. A closure command isolates the tubing unless the valve is stuck open.,إبقاء صمام الأمان مفتوحًا يسمح بالجريان. أمر الإغلاق يعزل الأنبوب ما لم يعلق الصمام مفتوحًا.
+Home,Home,الرئيسية
+Illustrative channel depth (in),Illustrative channel depth (in),عمق القناة التوضيحي (in)
+Illustrative contacts per foot,Illustrative contacts per foot,نقاط تواصل توضيحية لكل قدم
+Illustrative seal not set,Illustrative seal not set,العازل غير مثبت توضيحيًا
+Illustrative seal set,Illustrative seal set,تم تثبيت العازل توضيحيًا
+"Illustrative steady-state run: k = 100 mD, h = 25 ft, ΔP = 1,000 psi, μ = 0.5 cP, B = 1.4 RB/STB, rₑ = 660 ft, r_w = 0.375 ft.","Illustrative steady-state run: k = 100 mD, h = 25 ft, ΔP = 1,000 psi, μ = 0.5 cP, B = 1.4 RB/STB, rₑ = 660 ft, r_w = 0.375 ft.",مثال مستقر توضيحي: k = 100 mD، h = 25 ft، ΔP = 1000 psi، μ = 0.5 cP، B = 1.4 RB/STB، rₑ = 660 ft، r_w = 0.375 ft.
+Improved near-wellbore permeability,Improved near-wellbore permeability,نفاذية محسنة قرب البئر
+Inspect components,Inspect components,افحص المكوّنات
+Inspect the well and see how completion equipment operates.,Inspect the well and see how completion equipment operates.,افحص البئر وشاهد كيفية تشغيل معدات الإكمال.
+Interface language,Interface language,لغة الواجهة
+Internal pressure (psi),Internal pressure (psi),الضغط الداخلي (psi)
+Leaking seat,Leaking seat,تسرب عند المقعد
+"Lecture example, PDF pp. 116–134. The chart reconstruction assumes Sᶠᵐ = 0, uses Fig. 1-40 at b = 0.60 and hₜ/r_w = 66.67, then computes 4.25 × 25/15 = 7.083 for corrected configuration skin. The lecture reports 47% efficiency.","Lecture example, PDF pp. 116–134. The chart reconstruction assumes Sᶠᵐ = 0, uses Fig. 1-40 at b = 0.60 and hₜ/r_w = 66.67, then computes 4.25 × 25/15 = 7.083 for corrected configuration skin. The lecture reports 47% efficiency.",مثال المحاضرة، صفحات PDF 116–134. تفترض إعادة الحساب Sᶠᵐ = 0، وتستخدم الشكل 1-40 عند b = 0.60 و hₜ/r_w = 66.67، ثم تحسب 4.25 × 25/15 = 7.083 لسكين التهيئة المصحح. تُبلغ المحاضرة عن كفاءة 47٪.
+Lecture reference,Lecture reference,مرجع المحاضرة
+Lessons,Lessons,الدروس
+Lift tubing,Lift tubing,ارفع الأنبوب
+Load lecture worked example,Load lecture worked example,تحميل مثال المحاضرة
+Low,Low,منخفضة
+Lower tubing,Lower tubing,أنزل الأنبوب
+Main Menu,Main Menu,القائمة الرئيسية
+Main menu,Main menu,القائمة الرئيسية
+Manual reading,Manual reading,قراءة يدوية
+Mark complete,Mark complete,تحديد كمكتمل
+Medium,Medium,متوسطة
+Missing chart components are excluded by setting them to zero for this run.,Missing chart components are excluded by setting them to zero for this run.,استبعدت مركبات المخطط غير المدخلة بجعلها صفرًا في هذه التجربة.
+Mission evaluation,Mission evaluation,تقييم المهمة
+Modeled completion efficiency,Modeled completion efficiency,كفاءة الإكمال المحسوبة
+Moderate equipment complexity,Moderate equipment complexity,تعقيد متوسط للمعدات
+More components for independent control,More components for independent control,مكونات إضافية للتحكم المستقل
+Moving,Moving,يتحرك
+Narration,Narration,التعليق الصوتي
+Narrowing the connection increases flow resistance. The modeled efficiency drops to %.1f%% at the same drawdown.,Narrowing the connection increases flow resistance. The modeled efficiency drops to %.1f%% at the same drawdown.,يزيد تضييق الاتصال مقاومة الجريان. تنخفض الكفاءة المحسوبة إلى %.1f%% عند هبوط الضغط نفسه.
+Next,Next,التالي
+Next chapter,Next chapter,الفصل التالي
+No through flow,No through flow,لا يوجد جريان عابر
+No-skin baseline: FE = 100%,No-skin baseline: FE = 100%,خط أساس بلا سكين: FE = 100%
+"Normal baseline: 7,200 lbf","Normal baseline: 7,200 lbf",خط الأساس العادي: 7200 lbf
+"Normal baseline: open sleeve, forward drive","Normal baseline: open sleeve, forward drive",خط الأساس العادي: كم مفتوح ودفع أمامي
+Open command,Open command,أمر الفتح
+"Open interval (ft), pay = 25 ft","Open interval (ft), pay = 25 ft",المقطع المفتوح (ft)، السمك المنتج = 25 ft
+"Open the flapper first, then simulate loss of control pressure.","Open the flapper first, then simulate loss of control pressure.",افتح القلاب أولاً ثم حاكِ فقدان ضغط التحكم.
+Operating,Operating,سليم
+Opposing pressure (psi),Opposing pressure (psi),الضغط المعاكس (psi)
+Original permeability (mD),Original permeability (mD),النفاذية الأصلية (mD)
+Outside model range. Check the selected values.,Outside model range. Check the selected values.,خارج نطاق النموذج. تحقق من القيم المحددة.
+Outside the digitized chart range,Outside the digitized chart range,خارج نطاق المخطط المرقمن
+Partial penetration skin,Partial penetration skin,سكين الاختراق الجزئي
+Pause,Pause,إيقاف مؤقت
+Pause flow,Pause flow,أوقف الجريان مؤقتًا
+Pause motion,Pause motion,إيقاف الحركة
+Pause near an equipment item to inspect its role in the flow path.,Pause near an equipment item to inspect its role in the flow path.,أوقف العرض قرب أحد المكونات لتفحص دوره في مسار الجريان.
+Perforated interval,Perforated interval,المقطع المثقب
+Plan a completion and evaluate your decisions from reservoir to production.,Plan a completion and evaluate your decisions from reservoir to production.,خطط لإكمال البئر وقيّم قراراتك من المكمن إلى الإنتاج.
+Play,Play,تشغيل
+Play motion,Play motion,تشغيل الحركة
+Positive skin reduces flow. Negative skin raises modeled flow when the radial denominator stays positive.,Positive skin reduces flow. Negative skin raises modeled flow when the radial denominator stays positive.,السكين الموجب يخفض الجريان. السكين السالب يرفع الجريان المحسوب إذا بقي مقام معادلة الجريان الشعاعي موجبًا.
+Prediction,Prediction,التوقّع
+Presentation Mode,Presentation Mode,وضع العرض
+Presented by,Presented by,إعداد الطلبة
+Presented to:,Presented to:,إشراف:
+Previous,Previous,السابق
+Production and evaluation,Production and evaluation,الإنتاج والتقييم
+Production tubing,Production tubing,أنبوب الإنتاج
+Qualitative states. The drive slider indicates direction and the particle speed is illustrative.,Qualitative states. The drive slider indicates direction and the particle speed is illustrative.,حالات نوعية. يوضح المنزلق الاتجاه وسرعة الجسيمات توضيحية.
+Reduced motion,Reduced motion,تقليل الحركة
+"Relative drive, − reverse / + forward","Relative drive, − reverse / + forward",الدفع النسبي، − عكسي / + أمامي
+Relative equipment cost indicator,Relative equipment cost indicator,مؤشر الكلفة النسبية للمعدات
+Release,Release,حرّر
+Release hanger,Release hanger,حرّر الحامل
+Replay,Replay,إعادة
+Replay flow,Replay flow,أعد عرض الجريان
+Reservoir,Reservoir,المكمن
+Reservoir communication,Reservoir communication,اتصال المكمن بالبئر
+Reservoir scenario,Reservoir scenario,حالة المكمن
+Reset,Reset,إعادة ضبط
+Reset view,Reset view,إعادة العرض
+Restart mission,Restart mission,أعد المهمة
+Restart the mission?,Restart the mission?,هل تريد إعادة المهمة؟
+Restore,Restore,استعد
+Resume,Resume,استئناف
+Resume flow,Resume flow,استأنف الجريان
+Return to main menu,Return to main menu,العودة إلى القائمة
+Return to the three main modules,Return to the three main modules,العودة إلى الوحدات الرئيسية الثلاث
+Reverse flow,Reverse flow,اعكس الجريان
+Reverse flow blocked,Reverse flow blocked,الجريان المعاكس مسدود
+Reverse leakage through the seat,Reverse leakage through the seat,تسرب عكسي عبر المقعد
+Reverse path active,Reverse path active,مسار الجريان العكسي نشط
+Safety valve,Safety valve,صمام الأمان
+Sealed,Sealed,مُحكم
+Set hanger,Set hanger,اضبط الحامل
+Set packer,Set packer,اضبط العازل
+Setting,Setting,جارٍ الضبط
+Setting mechanism,Setting mechanism,آلية الضبط
+Settings,Settings,الإعدادات
+Shadows,Shadows,الظلال
+Show chart,Show chart,عرض المنحنى
+Show diagram,Show diagram,عرض المخطط التوضيحي
+Show entry,Show entry,أظهر المسارات
+Side-by-side comparison,Side-by-side comparison,عرض المقارنة جنباً إلى جنب
+"Skin terms represent formation, configuration and connection. Inputs are illustrative. Oil-only radial flow assumes equal drawdown and constant properties.","Skin terms represent formation, configuration and connection. Inputs are illustrative. Oil-only radial flow assumes equal drawdown and constant properties.",تمثل حدود التلف التكوين ونوع الإكمال والاتصال. المدخلات توضيحية. يفترض الجريان الشعاعي للنفط وحده تساوي هبوط الضغط وثبات الخواص.
+Skin-zone radius (ft),Skin-zone radius (ft),نصف قطر نطاق السكين (ft)
+Skip Intro,Skip Intro,تخطي المقدمة
+Sliding sleeve,Sliding sleeve,الكم المنزلق
+Slow · 0.35×,Slow · 0.35×,بطيء · ٠٫٣٥×
+Sound effects,Sound effects,المؤثرات الصوتية
+Speed · 1×,Speed · 1×,السرعة · ١×
+Start Simulation,Start Simulation,بدء المحاكاة
+Start again from the reservoir chapter and clear the six mission choices.,Start again from the reservoir chapter and clear the six mission choices.,ابدأ مجددًا من فصل المكمن وامسح اختيارات المهمة الستة.
+Stuck open,Stuck open,عالق في وضع الفتح
+Stuck shut,Stuck shut,عالق في وضع الإغلاق
+Student,Student,طالب
+Student Mode,Student Mode,وضع الطالب
+Surface outlet,Surface outlet,المخرج السطحي
+Surface wellhead,Surface wellhead,رأس البئر السطحي
+Switch between guided and manual chart reading,Switch between guided and manual chart reading,التبديل بين القراءة الموجهة واليدوية للمخطط
+Technical detail,Technical detail,مستوى التفاصيل
+"The piston moves when internal pressure exceeds opposing pressure. The example seal threshold is 8,000 lbf.","The piston moves when internal pressure exceeds opposing pressure. The example seal threshold is 8,000 lbf.",يتحرك المكبس عندما يتجاوز الضغط الداخلي الضغط المعاكس. حمل تثبيت العازل في المثال 8000 lbf.
+The selected access can admit unwanted gas or water. That possibility falls outside this oil-only calculation.,The selected access can admit unwanted gas or water. That possibility falls outside this oil-only calculation.,قد يسمح الاتصال المختار بدخول غاز أو ماء غير مرغوب فيه. يقع ذلك خارج حساب النفط أحادي الطور.
+The sleeve shifts to expose or cover lateral ports connecting the tubing and annulus.,The sleeve shifts to expose or cover lateral ports connecting the tubing and annulus.,يتحرك الكم ليكشف أو يغطي الفتحات الجانبية بين الأنبوب والحيز الحلقي.
+Two concentric regions with steady single-phase flow. Radius is logarithmic on the chart.,Two concentric regions with steady single-phase flow. Radius is logarithmic on the chart.,نطاقان متحدا المركز مع جريان أحادي الطور مستقر. محور نصف القطر لوغاريتمي.
+Unaltered baseline: Sᶠᵐ = 0,Unaltered baseline: Sᶠᵐ = 0,خط الأساس غير المتأثر: Sᶠᵐ = 0
+Unaltered equivalent,Unaltered equivalent,مكافئ للحالة غير المتأثرة
+Unset,Unset,غير مضبوط
+Use a manual skin reading,Use a manual skin reading,استخدم قراءة يدوية للسكين
+Use results from labs 3–5,Use results from labs 3–5,استخدم نتائج المختبرات 3–5
+View evaluation,View evaluation,عرض التقييم
+Watch the slips reach the casing before the packing element seals the annulus.,Watch the slips reach the casing before the packing element seals the annulus.,راقب وصول لقم التثبيت إلى الغلاف قبل أن يعزل عنصر الإحكام الفراغ الحلقي.
+Well Completion Operations · Faaiz · 2026 course PDF,Well Completion Operations · Faaiz · 2026 course PDF,عمليات إكمال الآبار · فائز · ملف مقرر 2026
+Well dimensions,Well dimensions,أبعاد البئر
+What you are seeing,What you are seeing,ماذا ترى؟
+Why?,Why?,لماذا؟
+X-Ray cutaway,X-Ray cutaway,مقطع الأشعة
+العربية,العربية,English
